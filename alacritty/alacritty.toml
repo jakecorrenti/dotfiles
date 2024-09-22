@@ -1,9 +1,9 @@
 [font]
-size = 8
+size = 9
 
 [font.normal]
 # family = "JetBrains Mono"
-family = "Terminus"
+family = "TerminessNerdFont"
 
 [font.offset]
 x = 1
