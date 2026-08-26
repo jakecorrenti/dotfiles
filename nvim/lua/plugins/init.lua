@@ -19,7 +19,16 @@ return {
                 cond = vim.fn.executable "make" == 1
             }
         },
-        opts = {},
+        opts = {
+            pickers = {
+                find_files = {
+                    theme = "ivy",
+                },
+                live_grep = {
+                    theme = "ivy",
+                }
+            },
+        },
     },
     { 'nvim-mini/mini.starter',       version = '*' },
     { 'nvim-mini/mini.statusline',    version = '*' },
@@ -78,5 +87,6 @@ return {
             vim.lsp.config('*', require("coq").lsp_ensure_capabilities({}))
         end,
     },
-    { 'akinsho/git-conflict.nvim', version = "*", config = true },
+    { 'akinsho/git-conflict.nvim',             version = "*", config = true },
+    { "https://github.com/nvim-mini/mini.nvim" },
 }

@@ -97,4 +97,4 @@ require("modus-themes").setup({
 	sign_column_background = true, -- Distinct background colors in sign column. `false` will disable background color and fallback to Normal background
 })
 
-vim.cmd.colorscheme 'torte'
+vim.cmd.colorscheme 'modus'
