@@ -4,7 +4,7 @@ import = [
     # "~/.config/alacritty/dawn_fox.toml",
     # "~/.config/alacritty/day_fox.toml",
     # "~/.config/alacritty/gruvbox_light.toml",
-    "~/.config/alacritty/gruvbox_dark.toml",
+    # "~/.config/alacritty/gruvbox_dark.toml",
     # "~/.config/alacritty/hyper.toml",
     # "~/.config/alacritty/zenburn.toml",
     # "~/.config/alacritty/minischeme_light.toml",
@@ -13,13 +13,16 @@ import = [
     # "~/.config/alacritty/tokyonight.toml",
     # "~/.config/alacritty/zenbones_light.toml",
     # "~/.config/alacritty/zenbones_dark.toml",
+    # "~/.config/alacritty/modus_operandi.toml",
+    "~/.config/alacritty/modus_vivendi.toml",
 ]
 
 [font]
-size = 8.5
+size = 8
 
 [font.normal]
-family = "Terminess Nerd Font"
+family = "Fira Code"
+# family = "Terminess Nerd Font"
 # family = "JetBrains Mono"
 # family = "SourceCode Pro"
 
